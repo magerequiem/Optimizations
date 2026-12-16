@@ -43,11 +43,14 @@ Approximate round trip times in milli-seconds:
 ## Step 2 - DNS Configuration
 1. Settings App (Wind + I)
 
-**Path :**```ml
+### Path :
+```ml
 Network & Internet > Advanced Network Settings
 Choose = Wifi/Ethernet > More Adaptor Options - edit
 Tab = Networking
-```**Configuration:**
+
+```
+### Configuration:
 ```yaml
 if :
 Client for Microsoft networks = :heavy_check_mark:

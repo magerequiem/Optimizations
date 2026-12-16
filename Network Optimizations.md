@@ -2,14 +2,15 @@
 
 ## Step 1 - Cmd ping check
 
-**1. Cmds**```yaml
+### 1. Cmds
+```yaml
 
 Wind + R > cmd > ok
 Cmds :
 ping 1.1.1.1
 ping 8.8.8.8
 ```
-**2. Example :**
+### 2. Example :
 ```yaml
 
 C:\Users\nonam>ping 1.1.1.1

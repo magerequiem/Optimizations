@@ -2,7 +2,8 @@
 
 ## Step 1 - Cmd ping check
 
-**1. Cmds**```java
+**1. Cmds**```yaml
+
 Wind + R > cmd > ok
 Cmds :
 ping 1.1.1.1

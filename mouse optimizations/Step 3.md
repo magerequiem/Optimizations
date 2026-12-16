@@ -1,5 +1,5 @@
 
-Registry Directory for Mouse Acceleration & Speed Tweaks
+### Registry Directory for Mouse Acceleration & Speed Tweaks
 
 Directory:
 ```ml

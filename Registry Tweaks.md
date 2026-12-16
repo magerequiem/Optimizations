@@ -4,8 +4,8 @@
 ```ml
 Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games
 ```
-**Settings:  **
-```yaml
+**Settings: **
+```ml
 1. GPU Priority = Decimal - 8
 2. Priority = Decimal - 6
 3. Scheduling Category = High
@@ -17,7 +17,7 @@ Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multime
 Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile
 ```
 **Settings:**
-```yaml
+```ml
 1. NetworkThrottlingIndex = Hexadecimal - ffffffff
 2. SystemResponsiveness = Decimal 14
 ```
@@ -29,6 +29,6 @@ Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multime
 Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl
 ```
 **Settings:**
-```yaml
+```ml
 1. Win32PrioritySeparation = Decimal - 38
 ```

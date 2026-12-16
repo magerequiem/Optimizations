@@ -9,7 +9,8 @@ Cmds :
 ping 1.1.1.1
 ping 8.8.8.8
 ```
-**2. Example :**```yaml
+**2. Example :**
+```yaml
 
 C:\Users\nonam>ping 1.1.1.1
 

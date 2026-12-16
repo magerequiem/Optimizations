@@ -105,7 +105,7 @@ Transmit Buffers = 2048 if Recieve buffers same else 2x Receive Buffers
 Rest all Disabled....
 ```
 
-```
+```yaml 
 # Advanced UDP Network Optimizations for Gaming
 
 This guide contains low-level Windows registry tweaks, network adapter configurations, and router settings optimized specifically for User Datagram Protocol (UDP) traffic. These settings reduce packet processing latency, minimize jitter, and prioritize real-time gaming data (such as VALORANT, CS2, and Apex Legends).

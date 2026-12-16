@@ -12,3 +12,4 @@ Settings:
 3. MouseThreshold2 = 0
 4. MouseSensitivity = 10
 ```
+(Note: Restart your PC after applying these changes so Windows reloads the values.)
